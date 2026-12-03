@@ -47,10 +47,10 @@ __Updated July 31, 2025__
 - 코딩을 사용하지 않고도 위 예제에서 다룬 데이터 마이닝을 자연어로 대화하면서 분석할 수 있습니다.
 - 또한, 자동 보고서 생성 기능이 있어 클릭 한번으로 단일세포 RNA-seq 데이터로부터 생물학적 통찰을 얻을 수 있습니다.
 - SCODiA를 이용해 자동으로 생성된 보고서
-  1. [Breast Cancer 데이터 보고서](https://drive.google.com/file/d/1cgbzEhSGIHtUEQspFSNryriuS3KfmCJx/view?usp=sharing)
-  2. [NSCLC 데이터 보고서](https://drive.google.com/file/d/1PbhRJIYrJkAAAHbJFBAdNnyobeiCbVWz/view?usp=sharing)
-  3. [PDAC 데이터 보고서](https://drive.google.com/file/d/1ogO4IE9rkmKFYM9OfTjDASfY1_IyfFd0/view?usp=sharing)
-  4. [Colitis 데이터 보고서](https://drive.google.com/file/d/1scJRW4Il6U9PRucM1MSBaCgTVy5h0xOg/view?usp=sharing)
+  1. [Breast Cancer 데이터 보고서](https://mlbi-lab.org/processed_examples/report/BRCA_GSE161529_hs_85K_scoda_results/index.html)
+  2. [NSCLC 데이터 보고서](https://mlbi-lab.org/processed_examples/report/NSCLC_GSE131907_hs_84K_scoda_results/index.html)
+  3. [PDAC 데이터 보고서](https://mlbi-lab.org/processed_examples/report/PDAC_GSE155698_10x_mtx_scoda_results/index.html)
+  4. [Colitis 데이터 보고서](https://mlbi-lab.org/processed_examples/report/Colon_SCP259_hs_88K_scoda_results/index.html)
 
 
 ## SCODA pipeline 사용해보기
