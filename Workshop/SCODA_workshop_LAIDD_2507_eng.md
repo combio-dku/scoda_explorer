@@ -55,10 +55,10 @@
 - It allows you to analyze the data-mining examples covered above through natural-language conversation, without writing code.
 - It also provides an automatic report-generation feature, allowing users to obtain biological insights from single-cell RNA-seq data with a single click.
 - Example reports automatically generated using SCODiA:
-  1. [Breast Cancer data report](https://drive.google.com/file/d/1cgbzEhSGIHtUEQspFSNryriuS3KfmCJx/view?usp=sharing)
-  2. [NSCLC data report](https://drive.google.com/file/d/1PbhRJIYrJkAAAHbJFBAdNnyobeiCbVWz/view?usp=sharing)
-  3. [PDAC data report](https://drive.google.com/file/d/1ogO4IE9rkmKFYM9OfTjDASfY1_IyfFd0/view?usp=sharing)
-  4. [Colitis data report](https://drive.google.com/file/d/1scJRW4Il6U9PRucM1MSBaCgTVy5h0xOg/view?usp=sharing)
+  1. [Breast Cancer 데이터 보고서](https://mlbi-lab.org/processed_examples/report/BRCA_GSE161529_hs_85K_scoda_results/index.html)
+  2. [NSCLC 데이터 보고서](https://mlbi-lab.org/processed_examples/report/NSCLC_GSE131907_hs_84K_scoda_results/index.html)
+  3. [PDAC 데이터 보고서](https://mlbi-lab.org/processed_examples/report/PDAC_GSE155698_10x_mtx_scoda_results/index.html)
+  4. [Colitis 데이터 보고서](https://mlbi-lab.org/processed_examples/report/Colon_SCP259_hs_88K_scoda_results/index.html)
 
 ## Trying Out the SCODA Pipeline
 
