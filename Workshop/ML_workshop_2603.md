@@ -34,9 +34,9 @@
 9. &nbsp;&nbsp; [실습 8 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_08_CNN.ipynb): CNN 기초 실습 (필기체 숫자 이미지)
 10. &nbsp;&nbsp; [실습 9 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_09_RNN_seq_pred.ipynb): RNN 기반 sequence prediction (시계열 데이터 예측)
 11. &nbsp;&nbsp; [실습 10 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_10_RNN_hihello.ipynb): RNN Sentence prediction (다음 문자열 예측)
-12. &nbsp;&nbsp; [실습 11 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_11_wikitext2_masked_language_modeling.ipynb): Transformer 응용: WikiText-2 기반 Masked Language Modeling (서브워드 토큰화, 가려진 토큰 복원)
-13. &nbsp;&nbsp; [실습 12 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_12_sentence_classification.ipynb): Transformer 응용: 네이버 영화 댓글의 긍정·부정 분류
-14. &nbsp;&nbsp; [실습 13 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_13_cifar10_masked_image_reconstruction.ipynb): Transformer 응용: CIFAR-10 기반 Masked Image Reconstruction
+12. &nbsp;&nbsp; [실습 11c 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_11c_Transformer_wikitext2_masked_language_modeling.ipynb): Transformer 응용: WikiText-2 기반 Masked Language Modeling (서브워드 토큰화, 가려진 토큰 복원)
+13. &nbsp;&nbsp; [실습 11a 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_11a_Transformer_sentence_classification.ipynb): Transformer 응용: 네이버 영화 댓글의 긍정·부정 분류
+14. &nbsp;&nbsp; [실습 11b 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_11b_Transformer_cifar10_masked_image_reconstruction.ipynb): Transformer 응용: CIFAR-10 기반 Masked Image Reconstruction
 
 - &nbsp;&nbsp; [실습 A1 주피터 노트북](https://colab.research.google.com/github/combio-dku/scoda_explorer/blob/main/Notebooks/ML_practice_02_regression_G2F_gridsearch.ipynb): Genome-to-Field 회귀분석 예제
 
